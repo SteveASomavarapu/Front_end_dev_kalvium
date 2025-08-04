@@ -4,3 +4,4 @@ Assignment | Git commands
 
 Date : 8/4/2025
 
+This was the first experience with git, hopefully with much more to come.
